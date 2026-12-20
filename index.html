@@ -401,9 +401,9 @@ h1,h2,h3,.btn,.num .v,.tier .p,.ticker span,.vhud b,.legend .lh b,.vcard b,.rig 
 .lg{display:block;color:#fff}
 .brand .lg{width:96px;height:20px}
 .brand span{font:700 12px/1.15 var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase;padding-left:16px;border-left:1px solid var(--line-2)}
-.intro .lg{width:min(56vw,340px);height:auto;aspect-ratio:4.75;filter:drop-shadow(0 0 22px rgba(154,77,255,.5));clip-path:inset(0 100% 0 0);animation:wipe 1s .1s var(--ease) forwards}
+.intro .lg{width:min(56vw,340px);height:auto;aspect-ratio:4.75;overflow:visible;filter:drop-shadow(0 0 18px rgba(154,77,255,.55));opacity:0;transform:translateX(-24px) skewX(-8deg);animation:wipe .9s .1s var(--ease) forwards}
 .intro .word{letter-spacing:.3em;font:700 14px/1 var(--mono);text-transform:uppercase;color:var(--muted)}
-@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes wipe{to{opacity:1;transform:none}}
 .hero .giant{opacity:.1;height:auto}
 .hero h1 .solid{background:none;color:#fff;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#fff}
 .hero h1 .solid i{display:inline-block;width:.42em;height:.16em;background:var(--cyan);transform:skewX(-22deg);margin-left:.04em;box-shadow:0 0 40px rgba(154,77,255,.6)}
